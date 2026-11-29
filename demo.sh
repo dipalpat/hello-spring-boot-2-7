@@ -41,7 +41,7 @@ step() { # step "comment" command...
 }
 
 # --- the demo ----------------------------------------------------------------
-step "Clone the sample Spring Boot 2.6 app" \
+step "Clone the sample Spring Boot 2.7 app" \
   "git clone git@github.com:dipalpat/hello-spring-boot-2-7.git"
 
 pe "cd hello-spring-boot-2-7"
@@ -60,23 +60,23 @@ echo "(demo branch: $DEMO_BRANCH)" >&2
 step "Install and select the project's Java version" "sdk env install"
 
 step "Publish the build config" "advisor build-config publish"
-step "Patch Spring Boot 2.7.18 to the latest 2.7.x (2.7.38)" "advisor patch apply --push"
+step "Patch Spring Boot 2.7.18 to the latest 2.7.x (2.7.37)" "advisor patch apply --push"
 step "Merge the PR on GitHub, then continue" \
   "gh pr merge ${DEMO_BRANCH}-patch-upgrade --merge --delete-branch"
 pe "git fetch -q && git reset -q --hard origin/${DEMO_BRANCH}"
 step "Re-publish the build config" "advisor build-config publish"
 
 step "Show the upgrade plan"    "advisor upgrade-plan get"
-step "Apply the first 3 steps, squashed" \
-  "advisor upgrade-plan apply --squash 3 --push"
+step "Apply the first 8 steps, squashed. Upgrade 2.7.37 - 3.5.x" \
+  "advisor upgrade-plan apply --squash 8 --push"
 step "Merge the PR on GitHub, then continue" \
   "gh pr merge ${DEMO_BRANCH}-upgrade-plan --merge --delete-branch"
 pe "git fetch -q && git reset -q --hard origin/${DEMO_BRANCH}"
 step "Re-publish the build config" "advisor build-config publish"
 
 step "Show the remaining upgrade plan" "advisor upgrade-plan get"
-step "Apply the next 6 steps, squashed, and push" \
-  "advisor upgrade-plan apply --squash 6 --push"
+step "Apply the next 2 steps, squashed, and push. Upgrade 3.5.x - 4.1.x" \
+  "advisor upgrade-plan apply --squash 2 --push"
 step "Merge the PR on GitHub, then continue" \
   "gh pr merge ${DEMO_BRANCH}-upgrade-plan --merge --delete-branch"
 pe "git fetch -q && git reset -q --hard origin/${DEMO_BRANCH}"
