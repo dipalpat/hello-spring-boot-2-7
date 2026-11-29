@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 600" width="1920" height="600" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7b"/></marker></defs>
+<rect width="1920" height="600" fill="#ffffff"/>
+<text x="960" y="58" text-anchor="middle" font-size="36" font-weight="700" fill="#1b2a38">Spring Boot upgrade with Application Advisor</text>
+<text x="960" y="94" text-anchor="middle" font-size="21" fill="#5b6b7b">From open-source 2.7.18 to Spring Boot 4.1 in small, reviewable pull requests</text>
+<rect x="40" y="140" width="240" height="230" rx="16" fill="#eef3f8" stroke="#3b6ea5" stroke-width="2"/>
+<circle cx="70" cy="140" r="22" fill="#3b6ea5"/><text x="70" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">1</text>
+<text x="160" y="196" text-anchor="middle" font-size="26" font-weight="700" fill="#1b2a38">Baseline</text>
+<text x="160" y="240" text-anchor="middle" font-size="20" fill="#34495e">App on open-source</text>
+<text x="160" y="266" text-anchor="middle" font-size="20" fill="#34495e">Spring Boot</text>
+<rect x="48" y="296" width="224" height="56" rx="8" fill="#fff" stroke="#c9d4df"/>
+<text x="160" y="320" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">advisor build-config</text>
+<text x="160" y="340" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">publish</text>
+<rect x="330" y="140" width="240" height="230" rx="16" fill="#eef3f8" stroke="#3b6ea5" stroke-width="2"/>
+<circle cx="360" cy="140" r="22" fill="#3b6ea5"/><text x="360" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">2</text>
+<text x="450" y="196" text-anchor="middle" font-size="26" font-weight="700" fill="#1b2a38">Patch</text>
+<text x="450" y="240" text-anchor="middle" font-size="20" fill="#34495e">Latest 2.7.x</text>
+<text x="450" y="266" text-anchor="middle" font-size="20" fill="#34495e">patch release</text>
+<rect x="338" y="296" width="224" height="56" rx="8" fill="#fff" stroke="#c9d4df"/>
+<text x="450" y="320" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">advisor patch apply</text>
+<text x="450" y="340" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">--push</text>
+<line x1="283" y1="255" x2="326" y2="255" stroke="#5b6b7b" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="620" y="140" width="240" height="230" rx="16" fill="#eef3f8" stroke="#3b6ea5" stroke-width="2"/>
+<circle cx="650" cy="140" r="22" fill="#3b6ea5"/><text x="650" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">3</text>
+<text x="740" y="196" text-anchor="middle" font-size="26" font-weight="700" fill="#1b2a38">Plan</text>
+<text x="740" y="240" text-anchor="middle" font-size="20" fill="#34495e">Review the multi-step</text>
+<text x="740" y="266" text-anchor="middle" font-size="20" fill="#34495e">upgrade path</text>
+<rect x="628" y="296" width="224" height="56" rx="8" fill="#fff" stroke="#c9d4df"/>
+<text x="740" y="320" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">advisor upgrade-plan</text>
+<text x="740" y="340" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">get</text>
+<line x1="573" y1="255" x2="616" y2="255" stroke="#5b6b7b" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="910" y="140" width="240" height="230" rx="16" fill="#e8f5ec" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="940" cy="140" r="22" fill="#2e8b57"/><text x="940" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">4</text>
+<text x="1030" y="196" text-anchor="middle" font-size="26" font-weight="700" fill="#1b2a38">Upgrade to 3.5</text>
+<text x="1030" y="240" text-anchor="middle" font-size="20" fill="#34495e">First 3 steps,</text>
+<text x="1030" y="266" text-anchor="middle" font-size="20" fill="#34495e">squashed</text>
+<rect x="918" y="296" width="224" height="56" rx="8" fill="#fff" stroke="#c9d4df"/>
+<text x="1030" y="320" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">advisor upgrade-plan apply</text>
+<text x="1030" y="340" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">--squash 3 --push</text>
+<line x1="863" y1="255" x2="906" y2="255" stroke="#5b6b7b" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="1200" y="175" width="170" height="160" rx="16" fill="#e8f5ec" stroke="#2e8b57" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="1285" y="213" text-anchor="middle" font-size="24" font-weight="700" fill="#1b2a38">Patch</text>
+<text x="1285" y="245" text-anchor="middle" font-size="19" fill="#34495e">Latest 3.5.x</text>
+<rect x="1208" y="263" width="154" height="56" rx="8" fill="#fff" stroke="#c9d4df"/>
+<text x="1285" y="287" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">advisor patch apply</text>
+<text x="1285" y="307" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">--push</text>
+<line x1="1153" y1="255" x2="1196" y2="255" stroke="#5b6b7b" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="1420" y="140" width="240" height="230" rx="16" fill="#e8f5ec" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="1450" cy="140" r="22" fill="#2e8b57"/><text x="1450" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">5</text>
+<text x="1540" y="196" text-anchor="middle" font-size="26" font-weight="700" fill="#1b2a38">Upgrade to 4.1</text>
+<text x="1540" y="240" text-anchor="middle" font-size="20" fill="#34495e">Next 6 steps,</text>
+<text x="1540" y="266" text-anchor="middle" font-size="20" fill="#34495e">squashed</text>
+<rect x="1428" y="296" width="224" height="56" rx="8" fill="#fff" stroke="#c9d4df"/>
+<text x="1540" y="320" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">advisor upgrade-plan apply</text>
+<text x="1540" y="340" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">--squash 6 --push</text>
+<line x1="1373" y1="255" x2="1416" y2="255" stroke="#5b6b7b" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="1710" y="175" width="170" height="160" rx="16" fill="#e8f5ec" stroke="#2e8b57" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="1795" y="213" text-anchor="middle" font-size="24" font-weight="700" fill="#1b2a38">Patch</text>
+<text x="1795" y="245" text-anchor="middle" font-size="19" fill="#34495e">Latest 4.1.x</text>
+<rect x="1718" y="263" width="154" height="56" rx="8" fill="#fff" stroke="#c9d4df"/>
+<text x="1795" y="287" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">advisor patch apply</text>
+<text x="1795" y="307" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">--push</text>
+<line x1="1663" y1="255" x2="1706" y2="255" stroke="#5b6b7b" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="160" y1="450" x2="1795" y2="450" stroke="#c9d4df" stroke-width="4"/>
+<circle cx="160" cy="450" r="11" fill="#fff" stroke="#3b6ea5" stroke-width="4"/>
+<text x="160" y="492" text-anchor="middle" font-size="19" font-weight="700" fill="#1b2a38">2.7.18</text>
+<circle cx="450" cy="450" r="11" fill="#fff" stroke="#3b6ea5" stroke-width="4"/>
+<text x="450" y="492" text-anchor="middle" font-size="19" font-weight="700" fill="#1b2a38">2.7.x (latest)</text>
+<circle cx="740" cy="450" r="11" fill="#fff" stroke="#3b6ea5" stroke-width="4"/>
+<text x="740" y="492" text-anchor="middle" font-size="19" font-weight="700" fill="#1b2a38">2.7.x (latest)</text>
+<circle cx="1030" cy="450" r="11" fill="#2e8b57" stroke="#2e8b57" stroke-width="4"/>
+<text x="1030" y="492" text-anchor="middle" font-size="19" font-weight="700" fill="#1b2a38">Spring Boot 3.5</text>
+<circle cx="1285" cy="450" r="11" fill="#fff" stroke="#2e8b57" stroke-width="4"/>
+<text x="1285" y="492" text-anchor="middle" font-size="19" font-weight="700" fill="#1b2a38">3.5.x (latest)</text>
+<circle cx="1540" cy="450" r="11" fill="#2e8b57" stroke="#2e8b57" stroke-width="4"/>
+<text x="1540" y="492" text-anchor="middle" font-size="19" font-weight="700" fill="#1b2a38">Spring Boot 4.1</text>
+<circle cx="1795" cy="450" r="11" fill="#fff" stroke="#2e8b57" stroke-width="4"/>
+<text x="1795" y="492" text-anchor="middle" font-size="19" font-weight="700" fill="#1b2a38">4.1.x (latest)</text>
+<rect x="30" y="530" width="1860" height="42" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+<text x="960" y="558" text-anchor="middle" font-size="20" fill="#34495e">Every apply opens a pull request  →  merge  →  re-publish the build config to TrueSource Hub (Spring Insights)</text>
+</svg>
