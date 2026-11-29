@@ -32,11 +32,11 @@
 <rect x="910" y="140" width="240" height="230" rx="16" fill="#e8f5ec" stroke="#2e8b57" stroke-width="2"/>
 <circle cx="940" cy="140" r="22" fill="#2e8b57"/><text x="940" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">4</text>
 <text x="1030" y="196" text-anchor="middle" font-size="26" font-weight="700" fill="#1b2a38">Upgrade to 3.5</text>
-<text x="1030" y="240" text-anchor="middle" font-size="20" fill="#34495e">First 3 steps,</text>
+<text x="1030" y="240" text-anchor="middle" font-size="20" fill="#34495e">First 8 steps,</text>
 <text x="1030" y="266" text-anchor="middle" font-size="20" fill="#34495e">squashed</text>
 <rect x="918" y="296" width="224" height="56" rx="8" fill="#fff" stroke="#c9d4df"/>
 <text x="1030" y="320" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">advisor upgrade-plan apply</text>
-<text x="1030" y="340" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">--squash 3 --push</text>
+<text x="1030" y="340" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">--squash 8 --push</text>
 <line x1="863" y1="255" x2="906" y2="255" stroke="#5b6b7b" stroke-width="3" marker-end="url(#arr)"/>
 <rect x="1200" y="175" width="170" height="160" rx="16" fill="#e8f5ec" stroke="#2e8b57" stroke-width="2" stroke-dasharray="8 5"/>
 <text x="1285" y="213" text-anchor="middle" font-size="24" font-weight="700" fill="#1b2a38">Patch</text>
@@ -48,11 +48,11 @@
 <rect x="1420" y="140" width="240" height="230" rx="16" fill="#e8f5ec" stroke="#2e8b57" stroke-width="2"/>
 <circle cx="1450" cy="140" r="22" fill="#2e8b57"/><text x="1450" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">5</text>
 <text x="1540" y="196" text-anchor="middle" font-size="26" font-weight="700" fill="#1b2a38">Upgrade to 4.1</text>
-<text x="1540" y="240" text-anchor="middle" font-size="20" fill="#34495e">Next 6 steps,</text>
+<text x="1540" y="240" text-anchor="middle" font-size="20" fill="#34495e">Next 2 steps,</text>
 <text x="1540" y="266" text-anchor="middle" font-size="20" fill="#34495e">squashed</text>
 <rect x="1428" y="296" width="224" height="56" rx="8" fill="#fff" stroke="#c9d4df"/>
 <text x="1540" y="320" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">advisor upgrade-plan apply</text>
-<text x="1540" y="340" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">--squash 6 --push</text>
+<text x="1540" y="340" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#1b2a38">--squash 2 --push</text>
 <line x1="1373" y1="255" x2="1416" y2="255" stroke="#5b6b7b" stroke-width="3" marker-end="url(#arr)"/>
 <rect x="1710" y="175" width="170" height="160" rx="16" fill="#e8f5ec" stroke="#2e8b57" stroke-width="2" stroke-dasharray="8 5"/>
 <text x="1795" y="213" text-anchor="middle" font-size="24" font-weight="700" fill="#1b2a38">Patch</text>
