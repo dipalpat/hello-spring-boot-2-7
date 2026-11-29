@@ -42,9 +42,9 @@ step() { # step "comment" command...
 
 # --- the demo ----------------------------------------------------------------
 step "Clone the sample Spring Boot 2.6 app" \
-  "git clone git@github.com:dipalpat/hello-spring-boot-2-6.git"
+  "git clone git@github.com:dipalpat/hello-spring-boot-2-7.git"
 
-pe "cd hello-spring-boot-2-6"
+pe "cd hello-spring-boot-2-7"
 
 # Hidden setup (not typed on screen): do all work on a throwaway branch so
 # `--push` never touches main. Delete it afterwards with:
@@ -54,7 +54,7 @@ git checkout -q -b "$DEMO_BRANCH"
 git config push.autoSetupRemote true
 # advisor's --push/PR flow looks up the current branch on GitHub, so it must exist remotely
 git push -q -u origin "$DEMO_BRANCH"
-gh repo set-default dipalpat/hello-spring-boot-2-6   # fresh clone has no gh default repo
+gh repo set-default dipalpat/hello-spring-boot-2-7   # fresh clone has no gh default repo
 echo "(demo branch: $DEMO_BRANCH)" >&2
 # `sdk use java` with no version prompts interactively; `sdk env install` reads .sdkmanrc and installs the JDK if missing
 step "Install and select the project's Java version" "sdk env install"
