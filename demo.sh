@@ -60,6 +60,12 @@ echo "(demo branch: $DEMO_BRANCH)" >&2
 step "Install and select the project's Java version" "sdk env install"
 
 step "Publish the build config" "advisor build-config publish"
+step "Patch Spring Boot 2.7.18 to the latest 2.7.x (2.7.38)" "advisor patch apply --push"
+step "Merge the PR on GitHub, then continue" \
+  "gh pr merge ${DEMO_BRANCH}-patch-upgrade --merge --delete-branch"
+pe "git fetch -q && git reset -q --hard origin/${DEMO_BRANCH}"
+step "Re-publish the build config" "advisor build-config publish"
+
 step "Show the upgrade plan"    "advisor upgrade-plan get"
 step "Apply the first 3 steps, squashed" \
   "advisor upgrade-plan apply --squash 3 --push"
@@ -68,10 +74,6 @@ step "Merge the PR on GitHub, then continue" \
 pe "git fetch -q && git reset -q --hard origin/${DEMO_BRANCH}"
 step "Re-publish the build config" "advisor build-config publish"
 
-step "Apply available patches and push" "advisor patch apply --push"
-step "Merge the PR on GitHub, then continue" \
-  "gh pr merge ${DEMO_BRANCH}-patch-upgrade --merge --delete-branch"
-pe "git fetch -q && git reset -q --hard origin/${DEMO_BRANCH}"
 step "Show the remaining upgrade plan" "advisor upgrade-plan get"
 step "Apply the next 6 steps, squashed, and push" \
   "advisor upgrade-plan apply --squash 6 --push"
